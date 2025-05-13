@@ -1,0 +1,61 @@
+= Block of Dust
+:toc: macro
+:toc-title: Table of Contents
+
+The Block of Dust is a luminous decorative block with limited functionality. It emits light and serves primarily as a storage or crafting intermediary for Dust.
+
+toc::[]
+
+== Obtaining
+
+=== Natural Generation
+
+- The Block of Dust does not naturally generate in the world.
+- It is not found in any biome, structure, or underground layer.
+
+=== Crafting
+
+A Block of Dust can be crafted by combining 9 Dust in a 3×3 crafting grid.
+
+.Crafting Recipe: Block of Dust
+[cols="3*^",frame=none,grid=none]
+|===
+| Dust | Dust | Dust
+| Dust | Dust | Dust
+| Dust | Dust | Dust
+
+3+| = Block of Dust
+|===
+
+=== Mining
+
+- Can be mined with any tool or by hand.
+- Drops 1 Dust unless mined with a Silk Touch tool.
+- Silk Touch will drop the block itself.
+
+== Usage
+
+=== Deconstruction
+
+A Block of Dust can be broken back down into 9 Dust in the crafting grid.
+
+.Deconstruction Recipe: Dust ×9
+[cols="1*^",frame=none,grid=none]
+|===
+| Block of Dust
+
+|→
+
+| Dust ×9
+|===
+
+=== Light Source
+
+- Emits a light level of 10.
+- Useful for low-level ambient lighting.
+
+== Trivia
+
+- The Block of Dust is currently the only light-emitting block made from Dust.
+- Since it does not generate naturally, players must craft it to use it in builds.
+- May serve as a placeholder for future Dust-based mechanics or technology.
