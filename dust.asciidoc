@@ -1,0 +1,36 @@
+= Dust
+:toc: macro
+:toc-title: Table of Contents
+
+Dust is a basic item with limited current use, primarily for crafting a Block of Dust. It is obtained exclusively by mining Block of Dust.
+
+toc::[]
+
+== Obtaining
+
+=== Mining
+
+- Dust can only be obtained by mining a Block of Dust.
+- Breaking a Block of Dust without Silk Touch drops 1 Dust.
+- Using a tool enchanted with Silk Touch will drop the Block of Dust itself.
+
+== Usage
+
+=== Crafting
+
+Dust can be crafted into a Block of Dust using a 3×3 crafting grid.
+
+.Crafting Recipe: Block of Dust
+[cols="3*^",frame=none,grid=none]
+|===
+| Dust | Dust | Dust
+| Dust | Dust | Dust
+| Dust | Dust | Dust
+
+3+| = Block of Dust
+|===
+
+== Trivia
+
+- Dust has no other use beyond creating or being created from a Block of Dust.
+- More features will be added later.
